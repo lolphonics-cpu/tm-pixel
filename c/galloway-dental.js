@@ -1,0 +1,2 @@
+/* Targeted Marketing LLC — Measurement Tag (Galloway Dental Group) */
+(function(){var d=document,u=["aHR0cHM6Ly90YWcuc2ltcGxpLmZpL3NpZml0YWcvMWU4NjY1MGMtMGQwOS00ZTg3LTliYzQtZWZmMjg3MzcyODgz"];if(window.__tmTagLoaded&&window.__tmTagLoaded['galloway-dental'])return;window.__tmTagLoaded=window.__tmTagLoaded||{};window.__tmTagLoaded['galloway-dental']=1;u.forEach(function(e){var s=d.createElement('script');s.async=true;s.src=atob(e);(d.head||d.documentElement).appendChild(s);});})();
