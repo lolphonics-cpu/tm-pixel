@@ -1,0 +1,2 @@
+/* Targeted Marketing LLC — Measurement Tag (Connectify Therapy) */
+(function(){var d=document,u=["aHR0cHM6Ly90YWcuc2ltcGxpLmZpL3NpZml0YWcvNzA1Y2Q5NDgtYmY0OC00MjQ5LTgyZDctMmU4NTk1MzUzNTBh"];if(window.__tmTagLoaded&&window.__tmTagLoaded['connectify-therapy'])return;window.__tmTagLoaded=window.__tmTagLoaded||{};window.__tmTagLoaded['connectify-therapy']=1;u.forEach(function(e){var s=d.createElement('script');s.async=true;s.src=atob(e);(d.head||d.documentElement).appendChild(s);});})();
