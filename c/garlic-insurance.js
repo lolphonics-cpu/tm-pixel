@@ -1,0 +1,2 @@
+/* Targeted Marketing LLC — Measurement Tag (Garlic Insurance) */
+(function(){var d=document,u=["aHR0cHM6Ly90YWcuc2ltcGxpLmZpL3NpZml0YWcvNjMyNmRmMmEtMTFjOS00NTZmLWJlMDYtYWY5MGJlYTcyNmMz"];if(window.__tmTagLoaded&&window.__tmTagLoaded['garlic-insurance'])return;window.__tmTagLoaded=window.__tmTagLoaded||{};window.__tmTagLoaded['garlic-insurance']=1;u.forEach(function(e){var s=d.createElement('script');s.async=true;s.src=atob(e);(d.head||d.documentElement).appendChild(s);});})();
