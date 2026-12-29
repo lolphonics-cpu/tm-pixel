@@ -1,0 +1,33 @@
+{
+  "galloway-dental": {
+    "client": "Galloway Dental Group",
+    "org_id": 592410,
+    "provider": "simplifi",
+    "tags": [
+      "https://tag.simpli.fi/sifitag/1e86650c-0d09-4e87-9bc4-eff287372883"
+    ]
+  },
+  "connectify-therapy": {
+    "client": "Connectify Therapy",
+    "org_id": 592416,
+    "provider": "simplifi",
+    "tags": [
+      "https://tag.simpli.fi/sifitag/705cd948-bf48-4249-82d7-2e859535350a"
+    ]
+  },
+  "garlic-insurance": {
+    "client": "Garlic Insurance",
+    "org_id": 594647,
+    "provider": "simplifi",
+    "tags": [
+      "https://tag.simpli.fi/sifitag/6326df2a-11c9-456f-be06-af90bea726c3"
+    ]
+  },
+  "brightside-academy": {
+    "client": "Brightside Academy",
+    "type": "SITE RT / VT (Other)",
+    "upstream": "https://tag.simpli.fi/sifitag/03a14ffc-7a41-4ed1-abb9-9210d0678796",
+    "url": "https://pixel.targetedmarketingllc.com/c/brightside-academy.js",
+    "added": "2026-12-29"
+  }
+}
